@@ -1,0 +1,15 @@
+{
+    "name": "createai-workshop-events",
+    "version": "0.0.1",
+    "description": "The three actions from the micro:bit CreateAI tutorial (waving, thumbs up, jazz hands), for rendering the workshop's blocks.",
+    "dependencies": {
+        "core": "*",
+        "machine-learning": "github:microbit-foundation/pxt-microbit-ml#v1.0.16"
+    },
+    "files": [
+        "events.ts"
+    ],
+    "targetVersions": {
+        "target": "7.0.0"
+    }
+}
