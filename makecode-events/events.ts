@@ -36,3 +36,9 @@ namespace ml {
         export const Help = new MlEvent(18, "مساعدة");
     }
 }
+
+//% color=#2b64c3 block="Workshop"
+namespace workshopTest {
+    //% block="workshop probe $ev"
+    export function probe(ev: MlEvent): void { }
+}
